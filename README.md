@@ -30,3 +30,11 @@ O projeto continua usando Android WebView e não exige bibliotecas adicionais. A
 - Banner próprio para Android TV com o símbolo completo e o nome do jogo (o launcher da TV usa o banner, não apenas o ícone quadrado).
 - Ícone adaptativo Android e fallback para versões antigas.
 - Cronômetro explicitamente decorativo e não focalizável; o foco do controle remoto permanece nos botões e campos interativos.
+
+
+## Otimização e adaptação multiplataforma
+- Layout responsivo para celular, tablet e Android TV, incluindo orientação retrato/paisagem.
+- Cronômetro atualiza os elementos existentes sem reconstruir a tela ao atingir os últimos cinco segundos.
+- WebView configurada para evitar zoom acidental, rolagem elástica e timers ativos em segundo plano.
+- Preferência por movimento reduzido respeitada pelo CSS.
+- Funcionalidades, banco local de participantes/configurações e situações mantidos.
