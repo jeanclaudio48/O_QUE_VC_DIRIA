@@ -24,3 +24,9 @@ Abra `app/src/main/assets/perguntas.js` no GitHub, clique no lápis, edite a lis
 
 ## Observação
 O projeto continua usando Android WebView e não exige bibliotecas adicionais. As configurações salvas anteriormente usam a mesma chave de armazenamento para preservar os participantes e o tempo já configurados.
+
+
+### Correções desta revisão
+- Banner próprio para Android TV com o símbolo completo e o nome do jogo (o launcher da TV usa o banner, não apenas o ícone quadrado).
+- Ícone adaptativo Android e fallback para versões antigas.
+- Cronômetro explicitamente decorativo e não focalizável; o foco do controle remoto permanece nos botões e campos interativos.

@@ -5,8 +5,8 @@
     <application
         android:allowBackup="true"
         android:label="O que você diria?"
-        android:icon="@drawable/app_icon"
-        android:banner="@drawable/banner"
+        android:icon="@mipmap/ic_launcher"
+        android:banner="@drawable/banner_tv"
         android:hardwareAccelerated="true"
         android:theme="@android:style/Theme.NoTitleBar.Fullscreen">
         <activity
